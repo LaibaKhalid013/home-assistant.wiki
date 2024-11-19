@@ -59,10 +59,10 @@ Before creating a new issue, search for existing issues to avoid duplicates.
 **User Documentation**: Located at https://www.home-assistant.io/docs/
 # Troubleshooting and FAQs
 ## Troubleshooting Common Issues:
-Refer to Common Issues and Fixes( https://www.home-assistant.io/docs/installation/troubleshooting/).
-FAQs:
+Refer to Common Issues and Fixes https://www.home-assistant.io/docs/installation/troubleshooting/.
+## FAQs:
 What should I do if my integration isn’t working as expected?
 Why do I get errors related to my Python environment?
-For more, check out FAQ Section.
+For more, check out FAQ Section https://www.home-assistant.io/faq/.
 
  
