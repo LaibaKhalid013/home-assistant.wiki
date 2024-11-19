@@ -67,6 +67,6 @@ For more, check out FAQ Section https://www.home-assistant.io/faq/.
 # Community and Support
 * **Forums:** Home Assistant Community http://community.home-assistant.io
 * **Discord:** Join the Home Assistant Core Discord for real-time discussion http://discord.gg/c5DvZ4e.
-* **GitHub Discussions:** [GitHub Discussions](https://github.com/home-assistant/core/discussions) for feature requests and project-specific discussions http://github.com/home-assistant/core/discussions .
+
 
  
